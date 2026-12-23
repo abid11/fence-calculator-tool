@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Sitemap: https://fence-calculator-tool.vercel.app/sitemap.xml
+
+
+
